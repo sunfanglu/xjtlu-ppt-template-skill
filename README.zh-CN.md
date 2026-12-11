@@ -32,7 +32,7 @@
 复制下面这段话：
 
 ```text
-请从 https://github.com/sunfanglu/xjtlu-template-skill 安装这个技能到我的个人 Codex skills 目录。
+请从 https://github.com/sunfanglu/xjtlu-ppt-template-skill 安装这个技能到我的个人 Codex skills 目录。
 先检查是否已有同名技能；如果已有，先备份并保留定制，不要直接覆盖。
 不要安装字体或可选依赖。安装后告诉我实际安装位置和素材是否齐全。
 ```

@@ -21,7 +21,7 @@ The supplied design uses Helvetica Neue and Hiragino Sans GB. Other devices may 
 ### Codex: ask the assistant
 
 ```text
-Install the skill from https://github.com/sunfanglu/xjtlu-template-skill
+Install the skill from https://github.com/sunfanglu/xjtlu-ppt-template-skill
 in my personal Codex skills directory. Inspect any existing installation first,
 back it up, and preserve my customizations. Do not install fonts or optional dependencies.
 ```
@@ -35,7 +35,7 @@ Clone into a temporary location, inspect the files, then copy the repository's s
 For a **fresh installation only**:
 
 ```bash
-git clone https://github.com/sunfanglu/xjtlu-template-skill.git /tmp/xjtlu-template-skill-review
+git clone https://github.com/sunfanglu/xjtlu-ppt-template-skill.git /tmp/xjtlu-template-skill-review
 mkdir -p "$HOME/.codex/skills"
 test ! -e "$HOME/.codex/skills/xjtlu-template-skill" && \
   mkdir "$HOME/.codex/skills/xjtlu-template-skill" && \

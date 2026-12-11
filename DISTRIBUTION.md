@@ -1,6 +1,6 @@
 # Distribution record / 分发记录
 
-Release date: 2026-12-11. Repository: https://github.com/sunfanglu/xjtlu-template-skill
+Release date: 2026-12-11. Repository: https://github.com/sunfanglu/xjtlu-ppt-template-skill
 
 The owner explicitly requested a public GitHub repository. This distribution includes the complete working skill, instructions, tests, and the supplied template/image assets. It does not include private user decks, historical backups, credentials, or caches.
 
