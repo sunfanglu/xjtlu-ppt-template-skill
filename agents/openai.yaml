@@ -1,0 +1,4 @@
+interface:
+  display_name: "XJTLU Template Skill"
+  short_description: "Create and safely revise XJTLU decks with preservation checks"
+  default_prompt: "Use $xjtlu-template-skill to create or revise my editable PPT, preserving the XJTLU style, content and notes."
